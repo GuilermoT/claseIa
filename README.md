@@ -1,1 +1,4 @@
 # claseIa
+
+## autor
+Guillermo Torres
